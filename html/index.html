@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SA - 02</title>
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        .tabla-principal {
+            width: 100%;
+            height: 100%;
+            border-collapse: collapse;
+        }
+
+        .columna {
+            vertical-align: top;
+            padding: 0;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .fondo-izq {
+            width: 1000px;
+            /* ancho fijo */
+            background-image: url("../Imagenes/Recurso 8.png");
+            background-size: 60% auto;
+            background-position: center right;
+            background-color: black;
+        }
+
+        .fondo-der {
+            width: auto;
+            /* ocupa todo lo demás */
+            background-color: #D6D6D6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5%;
+            height: 100%;
+        }
+
+
+        /* Para que el contenido no quede pegado a los bordes */
+        .fondo-der>* {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table class="tabla-principal" border="0" bgcolor="black">
+        <tr>
+            <!-- Columna izquierda -->
+            <td class="columna fondo-izq"></td>
+
+            <!-- Columna derecha -->
+            <td class="columna fondo-der">
+
+                <!-- Contenido (llenando toda la caja) -->
+                <h3 style="color: white;">Cristofer Juarez Garcia</h3>
+                <h1 style="color: black; font-size: 100px;">CroPhoto</h1>
+
+                <marquee behavior="alternate" width="200">
+                    <h1 style="color: #939393;">ELIGE YA</h1>
+                </marquee>
+
+                <form>
+                    <label>Escoger un servicio</label>
+                    <br>
+                    <select name="editor" id="editor">
+                        <option value="rd">Redes</option>
+                        <option value="spte">Soporte Técnico</option>
+                    </select>
+                    <br><br>
+                    <input type="submit" value="Enviar">
+                </form>
+
+                <button onclick="location.href='../HTML/inicio.html'" style="width: 200px; height: 100px; font-size: 300%; 
+                    border: 4px solid white; border-radius: 15px; 
+                    background-color: black; cursor: pointer;
+                    color: white;">
+                    inicio
+                </button>
+
+
+
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+
+</html>
